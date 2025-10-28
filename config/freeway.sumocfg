@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+    <input>
+        <net-file value="freeway.net.xml"/>
+        <route-files value="freeway.rou.xml"/>
+    </input>
+    <output>
+        <output-prefix value="results/"/>
+        <tripinfo-output value="results/tripinfo.xml"/>
+        <vehroutes-output value="results/vehroutes.xml"/>
+    </output>
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+        <step-length value="1"/>
+    </time>
+    <processing>
+        <ignore-route-errors value="true"/>
+        <max-depart-delay value="1"/>
+    </processing>
+    <traci_server>
+        <port value="8813"/>
+    </traci_server>
+</configuration>

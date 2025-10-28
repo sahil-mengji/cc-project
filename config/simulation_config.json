@@ -1,0 +1,53 @@
+{
+  "simulation": {
+    "name": "DTOSC VEC Simulation",
+    "duration": 100.0,
+    "time_step": 1.0,
+    "random_seed": 42
+  },
+  "network": {
+    "vehicle_count": 20,
+    "rsu_count": 5,
+    "communication_range": 500.0,
+    "vehicle_cpu_capacity": 1000,
+    "rsu_cpu_capacity": 5000
+  },
+  "tasks": {
+    "task_generation_rate": 5.0,
+    "avg_task_size": 100.0,
+    "avg_computation_cycles": 1000000,
+    "deadline_range": [50, 200]
+  },
+  "channel": {
+    "path_loss_ref": 32,
+    "path_loss_exponent": 2.5,
+    "ref_distance": 1.0,
+    "noise_floor": -90,
+    "propagation_speed": 300000000
+  },
+  "algorithm": {
+    "vehicle_cpu_capacity": 1000,
+    "base_transmission_delay": 5.0,
+    "offloading_threshold": 0.2,
+    "cache_hit_bonus": 50.0,
+    "base_frequency": 1000,
+    "base_power": 10.0
+  },
+  "sumo": {
+    "config_file": "/home/sahil/Desktop/cc-project/config/freeway.sumocfg",
+    "gui": false,
+    "verbose": false
+  },
+  "ns3": {
+    "host": "localhost",
+    "port": 5555,
+    "data_rate": 10,
+    "transmission_range": 500.0
+  },
+  "output": {
+    "results_dir": "/home/sahil/Desktop/cc-project/results",
+    "export_traces": true,
+    "export_metrics": true,
+    "export_interval": 10.0
+  }
+}
